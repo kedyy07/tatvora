@@ -20,6 +20,8 @@ Cosine similarity between the query and every stored passage; each scheme takes 
 - Script detection by Unicode character ranges (rule-based, not a model).
 - Search history (last 20) kept in the browser only; reopening one makes no model call.
 - Themed HTML report download, with Save as PDF.
+- Languages Tested -> Hindi, English, Tamil, Bengali, Marathi, Telugu
+- Speech to Text Recognition
 
 ## Run
 Python 3.8+, no packages to install: `sh start.sh`, then open http://localhost:8000.
